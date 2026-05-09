@@ -1,0 +1,57 @@
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b, #2563eb);
+    min-height: 100vh;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-nav {
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.hero-section {
+    margin-top: 100px;
+    padding: 50px;
+}
+
+.glass-card {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.form-control {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.custom-btn {
+    background: #38bdf8;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background: #0ea5e9;
+    transform: scale(1.03);
+}
+
+.profile-box {
+    margin: auto;
+    margin-top: 60px;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+.profile-img {
+}
